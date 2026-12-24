@@ -1,4 +1,4 @@
-"""Phase 0 check of this computer: uv run python -m guitar_live.check"""
+"""Phase 0 check of this computer: uv run python -m open_guitar_live.check"""
 
 import json
 import os

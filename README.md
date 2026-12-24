@@ -1,11 +1,11 @@
-# Guitar Live
+# Open Guitar Live
 
 A local Python app that coaches beginner guitar: it will watch your fretting hand through the
 laptop camera, listen through the mic, and say what to fix.
 
 **Status: early.** So far it has a computer check, a printable marker sheet and a live preview
 that shows whether the camera sees the markers. Chord checking, coaching and voice are not
-built yet. See the [plan](docs/brief.md).
+built yet. See the [spec and plan](docs/spec.md).
 
 ## Try it
 

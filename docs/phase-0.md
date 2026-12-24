@@ -38,7 +38,7 @@ The app works with either.
 ## 1. Check the computer
 
 ```bash
-uv run python -m guitar_live.check
+uv run python -m open_guitar_live.check
 ```
 
 It saves a picture from each camera in `check-output/`. Open them and note the number of the
@@ -77,7 +77,7 @@ fit, tell me how wide your headstock is.
 Sit as you would to play, facing the laptop, with the whole neck in view.
 
 ```bash
-uv run python -m guitar_live.preview --camera 0
+uv run python -m open_guitar_live.preview --camera 0
 ```
 
 Use the camera number from step 1. You pass when it says **All 3 markers seen** most of the

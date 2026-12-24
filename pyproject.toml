@@ -1,5 +1,5 @@
 [project]
-name = "guitar-live"
+name = "open-guitar-live"
 version = "0.1.0"
 description = "A local guitar coach that watches and listens"
 requires-python = "==3.11.*"

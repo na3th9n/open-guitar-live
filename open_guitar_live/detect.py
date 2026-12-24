@@ -2,7 +2,7 @@
 
 import cv2
 
-from guitar_live.markers import DICTIONARY, MARKERS
+from open_guitar_live.markers import DICTIONARY, MARKERS
 
 
 def find_markers(frame) -> dict:

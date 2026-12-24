@@ -2,9 +2,9 @@ import cv2
 import numpy as np
 import pytest
 
-from guitar_live.check import api_key_warning, find_mic, level_db
-from guitar_live.detect import find_markers
-from guitar_live.markers import MARKERS, make_pdf, marker_cells
+from open_guitar_live.check import api_key_warning, find_mic, level_db
+from open_guitar_live.detect import find_markers
+from open_guitar_live.markers import MARKERS, make_pdf, marker_cells
 
 
 def test_every_marker_is_detected_in_a_picture():

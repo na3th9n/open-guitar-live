@@ -1,12 +1,12 @@
-"""Live camera view showing which markers are seen: uv run python -m guitar_live.preview"""
+"""Live camera view showing which markers are seen: uv run python -m open_guitar_live.preview"""
 
 import argparse
 
 import cv2
 import numpy as np
 
-from guitar_live.detect import find_markers
-from guitar_live.markers import MARKERS
+from open_guitar_live.detect import find_markers
+from open_guitar_live.markers import MARKERS
 
 
 def main() -> None:
@@ -34,7 +34,7 @@ def main() -> None:
             text = "All 3 markers seen" if not missing else "Missing " + " ".join(missing)
             colour = (0, 200, 0) if not missing else (0, 0, 255)
             cv2.putText(frame, text, (20, 40), cv2.FONT_HERSHEY_SIMPLEX, 1, colour, 2)
-            cv2.imshow("Guitar Live - markers", frame)
+            cv2.imshow("Open Guitar Live - markers", frame)
             if cv2.waitKey(1) & 0xFF == ord("q"):
                 break
     finally:

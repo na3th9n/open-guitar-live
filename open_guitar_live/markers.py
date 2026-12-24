@@ -1,4 +1,4 @@
-"""Make the printable ArUco markers: uv run python -m guitar_live.markers"""
+"""Make the printable ArUco markers: uv run python -m open_guitar_live.markers"""
 
 import argparse
 from pathlib import Path
@@ -28,9 +28,9 @@ def marker_cells(marker_id: int):
 def make_pdf(path: Path, paper: str = "a4") -> None:
     width, height = PAPERS[paper]
     page = Canvas(str(path), pagesize=(width, height), invariant=1)
-    page.setTitle("Guitar Live markers")
+    page.setTitle("Open Guitar Live markers")
     page.setFont("Helvetica-Bold", 14)
-    page.drawString(15 * mm, height - 18 * mm, "Guitar Live markers - print at 100% (actual size)")
+    page.drawString(15 * mm, height - 18 * mm, "Open Guitar Live markers - print at 100% (actual size)")
     page.setFont("Helvetica", 10)
     page.drawString(
         15 * mm,
