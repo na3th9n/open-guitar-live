@@ -1,0 +1,23 @@
+[project]
+name = "guitar-live"
+version = "0.1.0"
+description = "A local guitar coach that watches and listens"
+requires-python = "==3.11.*"
+dependencies = [
+    "numpy",
+    "opencv-contrib-python",
+    "reportlab",
+    "sounddevice",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
