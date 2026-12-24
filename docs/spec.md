@@ -17,6 +17,10 @@ Beginner, right-handed, steel-string acoustic. MacBook mic and speakers, no head
 - Develop in a browser tab first, then wrap in Electron.
 - Python owns the camera and mic. It streams clean video, plus fret, string and fingertip
   positions as separate data.
+- The headstock sits at a different angle from the fretboard, so markers alone cannot place
+  the frets: calibrate once by clicking the nut and 12th fret on a frame.
+- During development Claude runs on the subscription login, and the app warns if
+  `ANTHROPIC_API_KEY` is set.
 
 ## UI
 
@@ -44,7 +48,8 @@ Beginner, right-handed, steel-string acoustic. MacBook mic and speakers, no head
 - If detection is uncertain, say so instead of correcting.
 - At lesson start, Claude (Sonnet or Opus) writes a line for each likely mistake. Lines are
   pre-rendered and triggered by local rules.
-- Live questions go to Claude Haiku. Questions about hand position include a still frame.
+- Live questions go to Claude Haiku
+  (`claude-haiku-5-5`); lesson planning used `claude-sonnet-5-6` in the first brief. Questions about hand position include a still frame.
 
 ## Voice
 
@@ -75,7 +80,8 @@ Stop after each step so it can be tested.
 1. **Claude login and distribution.** Anthropic does not allow third-party apps to offer
    claude.ai login or subscription limits without approval
    ([Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)). Downloaders
-   need their own API key. The subscription is fine for personal development only.
+   need their own API key. The subscription is fine for personal development only, and the
+   computer check's API key warning must change for the download build.
 2. **Search versus "no tools".** The first brief wanted one session with no tools. Searching
    for chords needs a second session with web search only.
 3. **Interruption with speakers.** Python records the mic but the page plays the voice, so
